@@ -1,0 +1,19 @@
+{
+  "name": "20260222-suno",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "suno-agent.mjs",
+  "scripts": {
+    "suno:login": "node suno-agent.mjs login",
+    "suno:generate": "node suno-agent.mjs generate",
+    "suno:download": "node suno-agent.mjs download"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Local Suno automation agent with Playwright",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  }
+}
